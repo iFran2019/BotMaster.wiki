@@ -6,7 +6,6 @@ The following documentation describes the essential components required for the 
 
 The `Main.java` file defines the main class of the plugin, which extends from a base `Plugin` class. This class is responsible for initializing the plugin and managing its lifecycle, such as enabling and disabling the plugin.
 
-**Code:**
 ```java
 package i.fran2019.Test;
 
@@ -47,7 +46,6 @@ public class Test extends Plugin {
 
 The `TestCMD.java` file defines a specific command for the plugin. Commands are functionalities that users can execute.
 
-**Code:**
 ```java
 package i.fran2019.Test.Commands;
 
@@ -85,7 +83,6 @@ public class TestCMD extends Command {
 
 The `bot.yml` file is a configuration file in YAML format that contains basic information about the plugin. This file is used by the system to load and identify the plugin.
 
-**Code:**
 ```yml
 main: i.fran2019.Test.Test
 name: TestPlugin
