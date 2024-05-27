@@ -1,7 +1,8 @@
+### Main.java (i.fran2019.Test.Main)
 
-***
-## Main.java (i.fran2019.Test.Main)
+This file defines the main class of the plugin, which extends from a base `Plugin` class. This main class is responsible for initializing the plugin and managing its lifecycle, such as enabling and disabling the plugin.
 
+**Code:**
 ```java
 package i.fran2019.Test;
 
@@ -10,22 +11,23 @@ import i.fran2019.BotMaster.BotMaster;
 import i.fran2019.Test.Commands.TestCMD;
 import lombok.Getter;
 
-@Getter public class Test extends Plugin {
+@Getter
+public class Test extends Plugin {
     private final Test test = this;
 
     public Test(BotMaster botMaster, String name, String description) {
         super(botMaster, name, description);
     }
 
-    //Enabling Logic
+    // Enabling Logic
     @Override
     public void onEnable() {
-        //Registering Command
-        getBotMaster().getCommandManager().registerCommand(new TestCMD("test2" /*CommandName*/));
+        // Registering Command
+        getBotMaster().getCommandManager().registerCommand(new TestCMD("test2" /* Command Name */));
         getLogger().info("Plugin Loaded");
     }
 
-    //Disabling Logic
+    // Disabling Logic
     @Override
     public void onDisable() {
         getLogger().info("Plugin Disabled");
@@ -33,8 +35,11 @@ import lombok.Getter;
 }
 ```
 
-## TestCMD.java  (i.fran2019.Test.Commands.TestCMD)
+### TestCMD.java (i.fran2019.Test.Commands.TestCMD)
 
+This file defines a specific command for the plugin. Commands are functionalities that users can execute.
+
+**Code:**
 ```java
 package i.fran2019.Test.Commands;
 
@@ -48,29 +53,30 @@ public class TestCMD extends Command {
         super(name);
     }
 
-    //Creating new command option
+    // Creating new command option
     @CommandOption(
             name = "Option1",
             description = "useless",
             required = true,
             type = OptionType.STRING,
-            // They can be in those two formats. In the last example, there is only the Value and the name is the same.
-            // choices = {"NAME|VALUE", "NAME"}
             choices = {"Test|test", "Test2|test2", "Test4"}
     )
     String option1;
 
-    //onExecuting command logic
+    // onExecuting command logic
     @Override
     public void onExecute(SlashCommandInteractionEvent e) {
-        //Send Response
-        e.reply("¡Hola desde el comando Test! Output: "+option1).queue();
+        // Send Response
+        e.reply("Hello from the Test command! Output: " + option1).queue();
     }
 }
 ```
 
-## bot.yml (Resources Folder)
+### bot.yml (Resources Folder)
 
+This is a configuration file in YAML format that contains basic information about the plugin. This file is used by the system to load and identify the plugin.
+
+**Code:**
 ```yml
 main: i.fran2019.Test.Test
 name: TestPlugin
