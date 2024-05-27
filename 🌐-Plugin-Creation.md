@@ -46,6 +46,22 @@ public class Test extends Plugin {
 </details>
 
 <details>
+<summary>📃 bot.yml (Resources Folder)</summary>
+
+<br>The `bot.yml` file is a configuration file in YAML format that contains basic information about the plugin. This file is used by the system to load and identify the plugin.
+
+```yml
+main: i.fran2019.Test.Test
+name: TestPlugin
+description: TestDescription
+```
+</details>
+
+## Commands Creation
+
+For creating new commands, use this straightforward template that extends Command and includes all key methods for adding options and handling events with ease.
+
+<details>
 <summary>📃 TestCMD.java (i.fran2019.Test.Commands.TestCMD)</summary>
 
 <br>The `TestCMD.java` file defines a specific command for the plugin. Commands are functionalities that users can execute.
@@ -81,18 +97,6 @@ public class TestCMD extends Command {
         e.reply("Hello from the Test command! Output: " + option1).queue();
     }
 }
-```
-</details>
-
-<details>
-<summary>📃 bot.yml (Resources Folder)</summary>
-
-<br>The `bot.yml` file is a configuration file in YAML format that contains basic information about the plugin. This file is used by the system to load and identify the plugin.
-
-```yml
-main: i.fran2019.Test.Test
-name: TestPlugin
-description: TestDescription
 ```
 </details>
 
