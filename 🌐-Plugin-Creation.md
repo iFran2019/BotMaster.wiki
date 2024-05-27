@@ -57,7 +57,7 @@ description: TestDescription
 ```
 </details>
 
-## Commands Creation
+## 🔔 Commands Creation
 
 For creating new commands, use this straightforward template that extends Command and includes all key methods for adding options and handling events with ease.
 
