@@ -48,7 +48,7 @@ public class Test extends Plugin {
 <details>
 <summary>📃 TestCMD.java (i.fran2019.Test.Commands.TestCMD)</summary>
 
-The `TestCMD.java` file defines a specific command for the plugin. Commands are functionalities that users can execute.
+<br>The `TestCMD.java` file defines a specific command for the plugin. Commands are functionalities that users can execute.
 
 ```java
 package i.fran2019.Test.Commands;
@@ -87,7 +87,7 @@ public class TestCMD extends Command {
 <details>
 <summary>📃 bot.yml (Resources Folder)</summary>
 
-The `bot.yml` file is a configuration file in YAML format that contains basic information about the plugin. This file is used by the system to load and identify the plugin.
+<br>The `bot.yml` file is a configuration file in YAML format that contains basic information about the plugin. This file is used by the system to load and identify the plugin.
 
 ```yml
 main: i.fran2019.Test.Test
