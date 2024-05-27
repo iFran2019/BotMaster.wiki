@@ -1,3 +1,7 @@
+# 🖥️ Usages
+
+To utilize this program, called BotMaster, Java 17 or later is required. It is recommended to upload it to a hosting site and have at least 1 GB of RAM available for smooth operation. A low to medium gamma processor is sufficient, though a higher gamma processor is preferable. If you have more than 50 servers, it's recommended to use global commands. It is executed using the command `java -jar (jarname)`.
+
 # 📄 Configuration
 
 ```yml
