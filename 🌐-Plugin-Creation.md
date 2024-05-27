@@ -1,5 +1,4 @@
-<details>
-<summary>📦 About Plugin Creation</summary>
+## 📦 About Plugin Creation
 
 The following documentation describes the essential components required for the creation and normal functioning of a plugin. This includes registering the plugin, starting it, and handling commands. Additionally, knowledge of [JDA (Java Discord API)](https://github.com/discord-jda/JDA) is essential for interacting with Discord.
 
@@ -102,6 +101,4 @@ description: TestDescription
 For a full example template, refer to the [BotMaster-TestPlugin repository](https://github.com/iFran2019/BotMaster-TestPlugin).
 
 By following this documentation, you can ensure that your plugin is correctly registered, starts properly, and handles commands efficiently.
-</details>
-
 </details>
