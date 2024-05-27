@@ -1,4 +1,4 @@
-## About Plugin Creation
+## 📦 About Plugin Creation
 
 The 3 files are essential for the normal functioning of a plugin, one for it to register correctly, another for starting the plugin and another for handling the commands.
 
