@@ -96,10 +96,8 @@ description: TestDescription
 ```
 </details>
 
-<details>
-<summary>Example Template</summary>
+## 💾 Example Template
 
 For a full example template, refer to the [BotMaster-TestPlugin repository](https://github.com/iFran2019/BotMaster-TestPlugin).
 
 By following this documentation, you can ensure that your plugin is correctly registered, starts properly, and handles commands efficiently.
-</details>
