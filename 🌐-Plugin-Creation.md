@@ -54,6 +54,7 @@ public class Test extends Plugin {
 main: i.fran2019.Test.Test
 name: TestPlugin
 description: TestDescription
+version: 1.0.1
 ```
 </details>
 
