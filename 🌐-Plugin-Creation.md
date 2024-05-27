@@ -1,4 +1,4 @@
-Aquí tienes los códigos convertidos en bloques de spoiler:
+Claro, aquí tienes los códigos como bloques de spoiler con un poco de espacio entre ellos:
 
 <details>
 <summary>📃 Main.java (i.fran2019.Test.Main)</summary>
@@ -90,9 +90,9 @@ description: TestDescription
 <details>
 <summary>Example Template</summary>
 
-For a full example template, refer to the [BotMaster-TestPlugin repository](https://github.com/iFran2019/BotMaster-TestPlugin).
+Para un ejemplo completo, consulta el repositorio [BotMaster-TestPlugin](https://github.com/iFran2019/BotMaster-TestPlugin).
 
-By following this documentation, you can ensure that your plugin is correctly registered, starts properly, and handles commands efficiently.
+Siguiendo esta documentación, puedes asegurarte de que tu plugin esté registrado correctamente, se inicie adecuadamente y maneje los comandos de manera eficiente.
 </details>
 
-¡Espero que esto sea lo que buscabas!
+¡Listo! ¿Hay algo más en lo que pueda ayudarte?
