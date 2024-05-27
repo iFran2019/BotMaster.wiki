@@ -1,10 +1,10 @@
 ## 📦 About Plugin Creation
 
-The 3 files are essential for the normal functioning of a plugin, one for it to register correctly, another for starting the plugin and another for handling the commands.
+The following documentation describes the essential components required for the creation and normal functioning of a plugin. This includes registering the plugin, starting it, and handling commands. 
 
 ### 📃 Main.java (i.fran2019.Test.Main)
 
-This file defines the main class of the plugin, which extends from a base `Plugin` class. This main class is responsible for initializing the plugin and managing its lifecycle, such as enabling and disabling the plugin.
+The `Main.java` file defines the main class of the plugin, which extends from a base `Plugin` class. This class is responsible for initializing the plugin and managing its lifecycle, such as enabling and disabling the plugin.
 
 **Code:**
 ```java
@@ -17,23 +17,27 @@ import lombok.Getter;
 
 @Getter
 public class Test extends Plugin {
+    // Reference to the current instance of the plugin
     private final Test test = this;
 
+    // Constructor to initialize the plugin with its name and description
     public Test(BotMaster botMaster, String name, String description) {
         super(botMaster, name, description);
     }
 
-    // Enabling Logic
+    // Called when the plugin is enabled
     @Override
     public void onEnable() {
-        // Registering Command
+        // Registering the command with the command manager
         getBotMaster().getCommandManager().registerCommand(new TestCMD("test2" /* Command Name */));
+        // Logging that the plugin has been loaded
         getLogger().info("Plugin Loaded");
     }
 
-    // Disabling Logic
+    // Called when the plugin is disabled
     @Override
     public void onDisable() {
+        // Logging that the plugin has been disabled
         getLogger().info("Plugin Disabled");
     }
 }
@@ -41,7 +45,7 @@ public class Test extends Plugin {
 
 ### 📃 TestCMD.java (i.fran2019.Test.Commands.TestCMD)
 
-This file defines a specific command for the plugin. Commands are functionalities that users can execute.
+The `TestCMD.java` file defines a specific command for the plugin. Commands are functionalities that users can execute.
 
 **Code:**
 ```java
@@ -53,11 +57,12 @@ import net.dv8tion.jda.api.events.interaction.command.SlashCommandInteractionEve
 import net.dv8tion.jda.api.interactions.commands.OptionType;
 
 public class TestCMD extends Command {
+    // Constructor to initialize the command with its name
     public TestCMD(String name) {
         super(name);
     }
 
-    // Creating new command option
+    // Creating a new command option with predefined choices
     @CommandOption(
             name = "Option1",
             description = "useless",
@@ -67,10 +72,10 @@ public class TestCMD extends Command {
     )
     String option1;
 
-    // onExecuting command logic
+    // Logic to be executed when the command is run
     @Override
     public void onExecute(SlashCommandInteractionEvent e) {
-        // Send Response
+        // Sending a response message to the user
         e.reply("Hello from the Test command! Output: " + option1).queue();
     }
 }
@@ -78,7 +83,7 @@ public class TestCMD extends Command {
 
 ### 📃 bot.yml (Resources Folder)
 
-This is a configuration file in YAML format that contains basic information about the plugin. This file is used by the system to load and identify the plugin.
+The `bot.yml` file is a configuration file in YAML format that contains basic information about the plugin. This file is used by the system to load and identify the plugin.
 
 **Code:**
 ```yml
@@ -87,4 +92,8 @@ name: TestPlugin
 description: TestDescription
 ```
 
-Example Template: [Template](https://github.com/iFran2019/BotMaster-TestPlugin)
+### Example Template
+
+For a full example template, refer to the [BotMaster-TestPlugin repository](https://github.com/iFran2019/BotMaster-TestPlugin).
+
+By following this documentation, you can ensure that your plugin is correctly registered, starts properly, and handles commands efficiently.
