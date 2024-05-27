@@ -1,5 +1,6 @@
 ## 📦 About Plugin Creation
 
+
 The following documentation describes the essential components required for the creation and normal functioning of a plugin. This includes registering the plugin, starting it, and handling commands. Additionally, knowledge of [JDA (Java Discord API)](https://github.com/discord-jda/JDA) is essential for interacting with Discord.
 
 <details>
