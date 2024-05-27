@@ -2,7 +2,7 @@
 
 The 3 files are essential for the normal functioning of a plugin, one for it to register correctly, another for starting the plugin and another for handling the commands.
 
-### Main.java (i.fran2019.Test.Main)
+### 📃 Main.java (i.fran2019.Test.Main)
 
 This file defines the main class of the plugin, which extends from a base `Plugin` class. This main class is responsible for initializing the plugin and managing its lifecycle, such as enabling and disabling the plugin.
 
@@ -39,7 +39,7 @@ public class Test extends Plugin {
 }
 ```
 
-### TestCMD.java (i.fran2019.Test.Commands.TestCMD)
+### 📃 TestCMD.java (i.fran2019.Test.Commands.TestCMD)
 
 This file defines a specific command for the plugin. Commands are functionalities that users can execute.
 
@@ -76,7 +76,7 @@ public class TestCMD extends Command {
 }
 ```
 
-### bot.yml (Resources Folder)
+### 📃 bot.yml (Resources Folder)
 
 This is a configuration file in YAML format that contains basic information about the plugin. This file is used by the system to load and identify the plugin.
 
