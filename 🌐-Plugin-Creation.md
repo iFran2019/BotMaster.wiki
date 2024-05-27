@@ -1,10 +1,7 @@
-## 📦 About Plugin Creation
+Aquí tienes los códigos convertidos en bloques de spoiler:
 
-The following documentation describes the essential components required for the creation and normal functioning of a plugin. This includes registering the plugin, starting it, and handling commands. Additionally, knowledge of [JDA (Java Discord API)](https://github.com/discord-jda/JDA) is essential for interacting with Discord.
-
-### 📃 Main.java (i.fran2019.Test.Main)
-
-The `Main.java` file defines the main class of the plugin, which extends from a base `Plugin` class. This class is responsible for initializing the plugin and managing its lifecycle, such as enabling and disabling the plugin.
+<details>
+<summary>📃 Main.java (i.fran2019.Test.Main)</summary>
 
 ```java
 package i.fran2019.Test;
@@ -41,10 +38,10 @@ public class Test extends Plugin {
     }
 }
 ```
+</details>
 
-### 📃 TestCMD.java (i.fran2019.Test.Commands.TestCMD)
-
-The `TestCMD.java` file defines a specific command for the plugin. Commands are functionalities that users can execute.
+<details>
+<summary>📃 TestCMD.java (i.fran2019.Test.Commands.TestCMD)</summary>
 
 ```java
 package i.fran2019.Test.Commands;
@@ -78,19 +75,24 @@ public class TestCMD extends Command {
     }
 }
 ```
+</details>
 
-### 📃 bot.yml (Resources Folder)
+<details>
+<summary>📃 bot.yml (Resources Folder)</summary>
 
-The `bot.yml` file is a configuration file in YAML format that contains basic information about the plugin. This file is used by the system to load and identify the plugin.
-
-```yml
+```yaml
 main: i.fran2019.Test.Test
 name: TestPlugin
 description: TestDescription
 ```
+</details>
 
-### Example Template
+<details>
+<summary>Example Template</summary>
 
 For a full example template, refer to the [BotMaster-TestPlugin repository](https://github.com/iFran2019/BotMaster-TestPlugin).
 
 By following this documentation, you can ensure that your plugin is correctly registered, starts properly, and handles commands efficiently.
+</details>
+
+¡Espero que esto sea lo que buscabas!
