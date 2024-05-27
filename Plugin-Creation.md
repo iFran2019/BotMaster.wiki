@@ -1,3 +1,7 @@
+## About Plugin Creation
+
+The 3 files are essential for the normal functioning of a plugin, one for it to register correctly, another for starting the plugin and another for handling the commands.
+
 ### Main.java (i.fran2019.Test.Main)
 
 This file defines the main class of the plugin, which extends from a base `Plugin` class. This main class is responsible for initializing the plugin and managing its lifecycle, such as enabling and disabling the plugin.
