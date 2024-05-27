@@ -1,7 +1,12 @@
-Claro, aquí tienes los códigos como bloques de spoiler con un poco de espacio entre ellos:
+<details>
+<summary>📦 About Plugin Creation</summary>
+
+The following documentation describes the essential components required for the creation and normal functioning of a plugin. This includes registering the plugin, starting it, and handling commands. Additionally, knowledge of [JDA (Java Discord API)](https://github.com/discord-jda/JDA) is essential for interacting with Discord.
 
 <details>
 <summary>📃 Main.java (i.fran2019.Test.Main)</summary>
+
+The `Main.java` file defines the main class of the plugin, which extends from a base `Plugin` class. This class is responsible for initializing the plugin and managing its lifecycle, such as enabling and disabling the plugin.
 
 ```java
 package i.fran2019.Test;
@@ -43,6 +48,8 @@ public class Test extends Plugin {
 <details>
 <summary>📃 TestCMD.java (i.fran2019.Test.Commands.TestCMD)</summary>
 
+The `TestCMD.java` file defines a specific command for the plugin. Commands are functionalities that users can execute.
+
 ```java
 package i.fran2019.Test.Commands;
 
@@ -80,7 +87,9 @@ public class TestCMD extends Command {
 <details>
 <summary>📃 bot.yml (Resources Folder)</summary>
 
-```yaml
+The `bot.yml` file is a configuration file in YAML format that contains basic information about the plugin. This file is used by the system to load and identify the plugin.
+
+```yml
 main: i.fran2019.Test.Test
 name: TestPlugin
 description: TestDescription
@@ -90,9 +99,9 @@ description: TestDescription
 <details>
 <summary>Example Template</summary>
 
-Para un ejemplo completo, consulta el repositorio [BotMaster-TestPlugin](https://github.com/iFran2019/BotMaster-TestPlugin).
+For a full example template, refer to the [BotMaster-TestPlugin repository](https://github.com/iFran2019/BotMaster-TestPlugin).
 
-Siguiendo esta documentación, puedes asegurarte de que tu plugin esté registrado correctamente, se inicie adecuadamente y maneje los comandos de manera eficiente.
+By following this documentation, you can ensure that your plugin is correctly registered, starts properly, and handles commands efficiently.
 </details>
 
-¡Listo! ¿Hay algo más en lo que pueda ayudarte?
+</details>
