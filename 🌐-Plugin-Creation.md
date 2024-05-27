@@ -6,6 +6,7 @@ The following documentation describes the essential components required for the 
 <details>
 <summary>📃 Main.java (i.fran2019.Test.Main)</summary>
 
+&nbsp;
 The `Main.java` file defines the main class of the plugin, which extends from a base `Plugin` class. This class is responsible for initializing the plugin and managing its lifecycle, such as enabling and disabling the plugin.
 
 ```java
