@@ -22,7 +22,6 @@ redis:
   # URI for connecting to the Redis instance.
   uri: ""
 
-
 # LavaLink configuration options.
 lavalink:
   # Enable or disable LavaLink usage.  
