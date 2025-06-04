@@ -8,6 +8,9 @@ To utilize this program, called BotMaster, Java 17 or later is required. It is r
 # The token used for authentication.
 token: ""
 
+# Enables or disables the debug mode.
+debug: false
+
 # MongoDB configuration options.
 mongodb:
   # Enable or disable MongoDB usage.
