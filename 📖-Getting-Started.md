@@ -15,6 +15,19 @@ mongodb:
   # URI for connecting to the MongoDB instance.
   uri: ""
 
+# Redis configuration options.
+redis:
+  # Enable or disable Redis usage.
+  enabled: false
+  # URI for connecting to the Redis instance.
+  uri: ""
+
+
+# LavaLink configuration options.
+lavalink:
+  # Enable or disable LavaLink usage.  
+  enabled: true
+
 # Command settings.
 commands:
   # Configuration for slash commands.
